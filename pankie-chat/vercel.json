@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "name": "pankie-chat",
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, must-revalidate" }
+      ]
+    }
+  ]
+}
